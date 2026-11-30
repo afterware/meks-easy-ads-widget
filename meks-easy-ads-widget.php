@@ -1,10 +1,14 @@
 <?php 
 /*
-Plugin Name: Meks Easy Ads Widget
-Plugin URI: http://mekshq.com
+Plugin Name: Meks Easy Ads Widget (Afterware maintained)
+Plugin URI: https://afterware.io/plugins/meks-easy-ads-widget
 Description: Display unlimited number of ads inside your WordPress widget. Specify custom ads size, randomize, rotate, enjoy!
 Author: Meks
-Version: 2.0.9
+Version: 2.0.9.1
+Afterware Changes: Modified by Afterware on 2026-11-17.
+Update URI: https://updates.afterware.io/meks-easy-ads-widget
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 Author URI: https://mekshq.com
 Text Domain: meks-easy-ads-widget
 Domain Path: /languages

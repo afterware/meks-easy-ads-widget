@@ -52,6 +52,7 @@ class MKS_Ads_Widget extends WP_Widget {
 	function widget( $args, $instance ) {
 		
 		$instance = wp_parse_args( (array) $instance, $this->defaults );
+		$instance['num_per_view'] = max( 1, absint( $instance['num_per_view'] ) );
 
 		extract( $args );
 
@@ -176,7 +177,7 @@ class MKS_Ads_Widget extends WP_Widget {
 		$instance = $old_instance;
 		$instance['title'] = wp_strip_all_tags( $new_instance['title'] );
 		$instance['size'] = $new_instance['size'];
-		$instance['num_per_view'] = absint($new_instance['num_per_view']);
+		$instance['num_per_view'] = max( 1, absint( $new_instance['num_per_view'] ?? 1 ) );
 		$instance['rotate'] = isset($new_instance['rotate']) ? 1 : 0;
 		$instance['randomize'] = isset($new_instance['randomize']) ? 1 : 0;
 		$instance['nofollow'] = isset($new_instance['nofollow']) ? 1 : 0;
